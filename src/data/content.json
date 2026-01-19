@@ -1,0 +1,139 @@
+{
+  "tr": {
+    "nav": { "skills": "Yetenekler", "projects": "Projeler", "hireMe": "Beni işe al" },
+    "hero": {
+      "name": "Almila Su",
+      "title1": "Yaratıcı düşünen",
+      "title2": "Minimalizm sever",
+      "desc": "Merhaba, ben Almila. Full-stack yazılım geliştiriciyim. Güçlü ve ölçeklenebilir, harika kullanıcı deneyimleri sunan frontend ürünleri geliştirecek bir geliştirici arıyorsanız, gelin tanışalım ve el sıkışalım.",
+      "cta1": "Beni işe al",
+      "cta2": "Github",
+      "cta3": "Linkedin",
+      "image": "/images/hero.jpg"
+    },
+    "skills": {
+      "title": "Yetenekler",
+      "items": [
+        { "title": "JavaScript", "desc": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum." },
+        { "title": "React.js", "desc": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum." },
+        { "title": "Node.js", "desc": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum." }
+      ]
+    },
+    "profile": {
+      "title": "Profil",
+      "leftTitle": "Profil",
+      "aboutTitle": "Hakkımda",
+      "rows": [
+        { "k": "Doğum tarihi", "v": "24.03.1996" },
+        { "k": "İkamet Şehri", "v": "Ankara" },
+        { "k": "Eğitim Durumu", "v": "Hacettepe Ünv. Biyoloji" },
+        { "k": "Tercih Ettiği Rol", "v": "Frontend, UI" }
+      ],
+      "about": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veniam aut, odit laborum aliquam voluptatum nisi mollitia. Mnima accusamus ratione soluta aperiam sit voluptate? Dicta quod deserunt quam temporibus cumque magnam! "
+    },
+    "projects": {
+      "title": "Projeler",
+      "labels": { "github": "Github", "site": "Siteyi Gör" },
+      "items": [
+        {
+          "title": "Workintech",
+          "desc": "Kullanıcıların hangi çerezleri kabul edip reddedeceğini seçmesine olanak tanıyan, basit, özelleştirilebilir ve minimal kurulumlu bir cookie eklentisidir. Vanilla JavaScript, SCSS ve Parcel Bundler kullanılarak geliştirilmiştir. NPM paketi olarak yayınlanmıştır ve GitHub deposu sayesinde kod ve tema üzerinde her türlü özelleştirme yapılabilir.",
+          "tags": ["react", "redux", "axios"],
+          "github": "https://github.com/",
+          "site": "https://example.com",
+          "image": "/images/p1.png"
+        },
+        {
+          "title": "Random Jokes",
+          "desc": "Kullanıcıların hangi çerezleri kabul edip reddedeceğini seçmesine olanak tanıyan, basit, özelleştirilebilir ve minimal kurulumlu bir cookie eklentisidir. Vanilla JavaScript, SCSS ve Parcel Bundler kullanılarak geliştirilmiştir. NPM paketi olarak yayınlanmıştır ve GitHub deposu sayesinde kod ve tema üzerinde her türlü özelleştirme yapılabilir.",
+          "tags": ["react", "redux", "axios"],
+          "github": "https://github.com/",
+          "site": "https://example.com",
+          "image": "/images/p2.png"
+        },
+        {
+          "title": "Journey",
+          "desc": "Kullanıcıların hangi çerezleri kabul edip reddedeceğini seçmesine olanak tanıyan, basit, özelleştirilebilir ve minimal kurulumlu bir cookie eklentisidir. Vanilla JavaScript, SCSS ve Parcel Bundler kullanılarak geliştirilmiştir. NPM paketi olarak yayınlanmıştır ve GitHub deposu sayesinde kod ve tema üzerinde her türlü özelleştirme yapılabilir.",
+          "tags": ["react", "redux", "axios"],
+          "github": "https://github.com/",
+          "site": "https://example.com",
+          "image": "/images/p3.png"
+        }
+      ]
+    },
+    "footer": {
+      "title": "Bir sonraki ürününüz için birlikte çalışalım.",
+      "email": "almilasucode@gmail.com",
+      "links": { "blog": "Kişisel Blog", "github": "Github", "linkedin": "Linkedin" }
+    }
+    
+  },
+  "en": {
+    "nav": { "skills": "Skills", "projects": "Projects", "hireMe": "Hire me" },
+    "hero": {
+      "name": "Almila Su",
+      "title1": "Creative thinker",
+      "title2": "Minimalism lover",
+      "desc": "Hi, I’m Almila. I’m a full-stack developer. If you are looking for a Developer who to craft solid and scalable frontend products with great user experiences. Let’s shake hands with me.",
+      "cta1": "Hire me",
+      "cta2": "Github",
+      "cta3": "Linkedin",
+      "image": "/images/hero.jpg"
+    },
+    "skills": {
+      "title": "Skills",
+      "items": [
+        { "title": "JavaScript", "desc": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum." },
+        { "title": "React.js", "desc": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum." },
+        { "title": "Node.js", "desc": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum." }
+      ]
+    },
+    "profile": {
+      "title": "Profile",
+      "leftTitle": "Profile",
+      "aboutTitle": "About Me",
+      "rows": [
+        { "k": "Birth date", "v": "24.03.1996" },
+        { "k": "City", "v": "Ankara" },
+        { "k": "Education", "v": "Hacettepe Uni. Biology" },
+        { "k": "Preferred role", "v": "Frontend, UI" }
+      ],
+      "about": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veniam aut, odit laborum aliquam voluptatum nisi mollitia. Mnima accusamus ratione soluta aperiam sit voluptate? Dicta quod deserunt quam temporibus cumque magnam! "
+    },
+    "projects": {
+      "title": "Projects",
+      "links": { "github": "Github", "site": "View Site" },
+      "items": [
+        {
+          "title": "Workintech",
+          "desc": "A simple, customizable, minimal setup cookie plugin that allows your users to select which cookies to accept or decline. This was created with vanilla JS, SCSS and Parcel Bundler and is available as a NPM package and the git repository makes any type of customization to code and themes possible.",
+          "tags": ["react", "redux", "axios"],
+          "github": "https://github.com/",
+          "site": "https://example.com",
+          "image": "/images/p1.png"
+        },
+        {
+          "title": "Random Jokes",
+          "desc": "A simple, customizable, minimal setup cookie plugin that allows your users to select which cookies to accept or decline. This was created with vanilla JS, SCSS and Parcel Bundler and is available as a NPM package and the git repository makes any type of customization to code and themes possible.",
+          "tags": ["react", "redux", "axios"],
+          "github": "https://github.com/",
+          "site": "https://example.com",
+          "image": "/images/p2.png"
+        },
+        {
+          "title": "Journey",
+          "desc": "A simple, customizable, minimal setup cookie plugin that allows your users to select which cookies to accept or decline. This was created with vanilla JS, SCSS and Parcel Bundler and is available as a NPM package and the git repository makes any type of customization to code and themes possible.",
+          "tags": ["react", "redux", "axios"],
+          "github": "https://github.com/",
+          "site": "https://example.com",
+          "image": "/images/p3.png"
+        }
+      ]
+    },
+    "footer": {
+      "title": "Let’s work together on your next product.",
+      "email": "almilasucode@gmail.com",
+      "links": { "blog": "Personal Blog", "github": "Github", "linkedin": "Linkedin" }
+    }
+  }
+}
